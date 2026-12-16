@@ -16,7 +16,5 @@ dotnet build Sticky.csproj -c Release
 
 See [installer build instructions](installer/README.md) to build `Setup.exe` with Inno Setup.
 
-## Local data
 
-Sticky stores saved notes and settings under `%LOCALAPPDATA%\Sticky`.
 
